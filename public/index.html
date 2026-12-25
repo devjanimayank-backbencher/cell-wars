@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cell Wars — Multiplayer Arena</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="game"></canvas>
+  <div class="topbar"><div class="brand"><span class="brand-dot"></span>CELL<span>WARS</span></div><div class="status"><i></i><span id="online">Connecting...</span></div></div>
+  <aside class="leaderboard glass"><div class="panel-title">🏆 TOP PLAYERS</div><ol id="leaders"><li class="empty">Waiting for players...</li></ol></aside>
+  <div class="hud glass"><div class="hud-label">YOUR MASS</div><div id="mass">25</div><div class="hud-sub">Keep growing to dominate</div></div>
+  <div class="help glass">🖱️ Move your mouse to steer <span>•</span> Eat food <span>•</span> Avoid bigger cells</div>
+  <div id="overlay" class="overlay"><div class="join-card"><div class="orb orb-one"></div><div class="orb orb-two"></div><div class="eyebrow">REAL-TIME MULTIPLAYER ARENA</div><h1>Become the<br><span>BIGGEST CELL.</span></h1><p>Eat. Grow. Dominate the arena.</p><form id="join-form"><input id="nickname" maxlength="16" placeholder="Enter your nickname" autocomplete="off" required /><button type="submit">PLAY NOW <span>→</span></button></form><div class="join-note">No download required · Play in your browser</div></div></div>
+  <div id="death" class="overlay hidden"><div class="join-card death-card"><div class="eyebrow">GAME OVER</div><h1>YOU GOT<br><span>ABSORBED.</span></h1><p id="final-score">You were eaten by a bigger cell.</p><button id="again">PLAY AGAIN →</button></div></div>
+  <script src="/socket.io/socket.io.js"></script><script src="game.js"></script>
+</body>
+</html>
